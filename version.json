@@ -1,0 +1,7 @@
+{
+  "latest_version": "1.0.0",
+  "version_code": 1,
+  "apk_url": "https://github.com/bangzoo/fintrack-releases/releases/download/v1.0.0/app-release.apk",
+  "changelog": "Versi pertama FinTrack — catat keuangan, scan struk, budget per kategori.",
+  "force_update": false
+}
